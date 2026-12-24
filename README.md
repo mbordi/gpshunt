@@ -1,4 +1,4 @@
-[gpshunt (2) (2).html](https://github.com/user-attachments/files/36820267/gpshunt.2.2.html)
+[gpshunt (2) (3).html](https://github.com/user-attachments/files/36820666/gpshunt.2.3.html)
 <html>
 <!-- GPS based puzzle hunt. Show only a number on screen.
      That number is the distance in feet from the current position
@@ -74,8 +74,8 @@ div {
 <script>
 
 // Example: San Francisco Yoda statue outside Lucasfilm
-targetLat='43.259656';
-targetLong='-79.989445';
+targetLat='43.259664123889706';
+targetLong='-79.98941514755732;
 successImage='https://upload.wikimedia.org/wikipedia/en/f/ff/SuccessKid.jpg';
 targetSize = 3; // distance in feet to target for success
 
