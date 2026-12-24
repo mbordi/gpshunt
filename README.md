@@ -74,8 +74,8 @@ div {
 <script>
 
 // Example: San Francisco Yoda statue outside Lucasfilm
-targetLat='43.269131';
-targetLong='-79.961364';
+targetLat='43.259656';
+targetLong='-79.989445';
 successImage='https://upload.wikimedia.org/wikipedia/en/f/ff/SuccessKid.jpg';
 targetSize = 5; // distance in feet to target for success
 
